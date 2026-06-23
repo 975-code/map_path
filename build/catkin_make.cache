@@ -1,0 +1,2 @@
+map_path_planner
+-DCATKIN_DEVEL_PREFIX=/home/aoting/data/map_path_planner_ws/devel -DCMAKE_INSTALL_PREFIX=/home/aoting/data/map_path_planner_ws/install -G Unix Makefiles

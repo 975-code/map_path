@@ -1,0 +1,8 @@
+prefix=/home/aoting/data/map_path_planner_ws/install
+
+Name: map_path_planner
+Description: Description of map_path_planner
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: roscpp std_msgs nav_msgs sensor_msgs geometry_msgs cv_bridge image_transport
